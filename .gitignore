@@ -1,0 +1,22 @@
+# 构建与打包生成物（可由 tooling 脚本重新生成，不入库）
+/build/
+/dist/
+/lib/
+/assets/
+
+# 构建脚本打包进 APK 的生成物（游戏源码来自主仓库 + DSH-Go 精简运行时）
+/android-app/src/main/assets/game/
+/android-app/src/main/assets/runtime/
+
+# 密钥与签名绝不入库
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# 本地临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
