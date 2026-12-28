@@ -9,7 +9,7 @@ import java.io.IOException;
 import java.io.InputStream;
 
 final class GameInstaller {
-    static final String BUILD_ID = "v3.4.0-2abc3b4";
+    static final String BUILD_ID = "v3.4.0-c252554";
     private static final String[] CODE = {"server.js", "qr.js", "package.json", "src", "public", "node_modules"};
 
     static File install(Context context) throws IOException {

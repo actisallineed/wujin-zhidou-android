@@ -10,7 +10,7 @@ from pathlib import Path, PurePosixPath
 
 ROOTFS = "assets/runtime/wujin-rootfs-arm64.tar.xz"
 GAME_VERSION = "3.4.0"
-GAME_BUILD_ID = b"v3.4.0-2abc3b4"
+GAME_BUILD_ID = b"v3.4.0-c252554"
 NATIVE = {
     "lib/arm64-v8a/libandroid-shmem.so": "84475798e07c8174dbbfaec70a827fdb02f19ffa69a589380c13e7507fd0e731",
     "lib/arm64-v8a/libproot-loader.so": "1da54355333cca3fb6ee10e3b82a24df24fb230c99241ce83809bf9e240609b5",

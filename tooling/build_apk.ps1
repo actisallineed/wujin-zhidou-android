@@ -28,8 +28,8 @@ foreach ($path in @($DshApkPath, $GameRepository, $Python, $Node, $Npm, $Jdk, $A
 }
 
 $commit = (& git -C $GameRepository rev-parse --short=7 HEAD).Trim()
-if ($LASTEXITCODE -ne 0 -or $commit -ne '2abc3b4') {
-    throw "Expected the reviewed game snapshot 2abc3b4, found $commit. Review and update the Android build id before using another commit."
+if ($LASTEXITCODE -ne 0 -or $commit -ne 'c252554') {
+    throw "Expected the reviewed game snapshot c252554, found $commit. Review and update the Android build id before using another commit."
 }
 $gameVersion = (& git -C $GameRepository show 'HEAD:package.json' | ConvertFrom-Json).version
 $installer = Get-Content (Join-Path $Project 'android-app/src/main/java/io/github/wujinzhidou/GameInstaller.java') -Raw -Encoding UTF8
