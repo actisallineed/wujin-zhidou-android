@@ -1,12 +1,12 @@
 # Third-party code and runtime notices
 
-The Android APK combines the existing 《无尽智斗》 game source with a deliberately small runtime extracted from the official DSH-Go Android release. Please preserve this notice and the license texts under `android-app/src/main/assets/licenses` when sharing a modified build. This test APK has not been approved for public distribution.
+The Android APK combines the existing 《无尽智斗》 game source with a deliberately small runtime extracted from the official DSH-Go Android release. Please preserve this notice and the license texts under `android-app/src/main/assets/licenses` when sharing a modified build.
 
 ## DSH-Go runtime
 
 The PRoot Android binaries and the source Linux runtime came from the arm64 Android APK for [DSH-Go v2.3.3](https://github.com/ccch1mneyyy/dsh-go/releases/tag/v2.3.3). Its complete runtime manifest is included in the test APK assets. The corresponding upstream source is [the v2.3.3 source tree](https://github.com/ccch1mneyyy/dsh-go/tree/v2.3.3). DSH-Go itself is licensed under AGPL-3.0. This wrapper is a separate Android application and does not include DSH-Go's Flutter client.
 
-The selected `libproot.so` and `libproot-loader.so` binaries are PRoot 5.1.107.105. They are licensed under GPL-2.0. The complete PRoot license text is `PRoot-GPL-2.0.txt`.
+The selected `libproot.so` and `libproot-loader.so` binaries are PRoot 5.1.107.105. They are licensed under GPL-2.0. The complete PRoot license text is `PRoot-GPL-2.0.txt`. The corresponding source code is the Termux PRoot release [v5.1.107.105](https://github.com/termux/proot/releases/tag/v5.1.107.105), built with the recipes in [termux-packages/packages/proot](https://github.com/termux/termux-packages/tree/master/packages/proot).
 
 `libtalloc.so` is talloc 2.6.0, licensed under LGPL-3.0-or-later. `libandroid-shmem.so` is libandroid-shmem 0.7, distributed with the three-clause BSD notice in `libandroid-shmem-BSD-3-Clause.txt`.
 

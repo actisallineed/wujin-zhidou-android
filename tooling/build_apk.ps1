@@ -1,6 +1,6 @@
 param(
     [string]$DshApkPath = 'D:/Tools/WujinBuild/source/dsh-go-v2.3.3-arm64.apk',
-    [string]$GameRepository = 'C:/Users/chenbo/WorkBuddy/2026-12-05-20-24-05/AI做局-交付包-G-20261205-01/08-代码包',
+    [string]$GameRepository = (Join-Path $env:USERPROFILE 'WorkBuddy/2026-12-05-20-24-05/AI做局-交付包-G-20261205-01/08-代码包'),
     [string]$OutputApk = '',
     [string]$AndroidVersionName = '1.0.0-rc2',
     [int]$AndroidVersionCode = 101
@@ -8,8 +8,8 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $Project = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
-$Python = 'C:/Users/chenbo/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe'
-$Node = 'C:/Users/chenbo/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe'
+$Python = (Join-Path $env:USERPROFILE '.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe')
+$Node = (Join-Path $env:USERPROFILE '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node.exe')
 $Npm = 'D:/HBuilderX.5.07.2026041006/HBuilderX/plugins/npm/node_modules/npm/bin/npm-cli.js'
 $Jdk = 'D:/HBuilderX.5.07.2026041006/HBuilderX/plugins/amazon-corretto/bin'
 $env:JAVA_HOME = Split-Path $Jdk -Parent
