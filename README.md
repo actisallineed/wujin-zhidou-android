@@ -29,3 +29,7 @@ APK 已使用用户提供的金线侦探图标。玩家行动页可以请求最�
 ## 第三方许可
 
 DSH-Go v2.3.3 来源、压缩运行环境清单、Node.js 第三方许可和使用到的 PRoot、talloc、libandroid-shmem、XZ Java、ZXing 许可文本见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 及 `android-app/src/main/assets/licenses/`。发布任何修改版 APK 前需核对相关开源许可要求。DSH-Go 使用 AGPL-3.0，本工程附带了完整许可文本和上游来源链接。
+
+## 作者
+
+成's objection（致谢：adarksans）
